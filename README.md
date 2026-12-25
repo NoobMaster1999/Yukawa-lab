@@ -9,7 +9,7 @@ This repository hosts the research paper **"Anthropic Bounds on the Electron Yuk
 ## Live Demo & Paper
 
 * **Interactive Explorer:** [Launch Yukawa Lab](https://noobmaster1999.github.io/Yukawa-lab/)
-* **Research Paper:** [Read the Full Paper (PDF/DOCX)](./paper.pdf)
+* **Research Paper:** [Read the Full Paper](./paper.pdf)
 
 ---
 
