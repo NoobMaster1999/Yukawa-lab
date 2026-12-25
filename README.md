@@ -8,8 +8,8 @@ This repository hosts the research paper **"Anthropic Bounds on the Electron Yuk
 
 ## Live Demo & Paper
 
-* **Interactive Explorer:** [Launch Yukawa Lab](https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/Yukawa-Lab.html) *(or `index.html` if renamed)*
-* **Research Paper:** [Read the Full Paper (PDF/DOCX)](./Document.docx) *(update link if converted to PDF)*
+* **Interactive Explorer:** [Launch Yukawa Lab](https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/Yukawa-Lab.html)
+* **Research Paper:** [Read the Full Paper (PDF/DOCX)](./paper.pdf)
 
 > **Note:** Replace `YOUR-USERNAME` and `YOUR-REPO-NAME` with your actual GitHub username and repository name once GitHub Pages is enabled.
 
