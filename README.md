@@ -11,8 +11,6 @@ This repository hosts the research paper **"Anthropic Bounds on the Electron Yuk
 * **Interactive Explorer:** [Launch Yukawa Lab](https://noobmaster1999.github.io/Yukawa-lab/)
 * **Research Paper:** [Read the Full Paper (PDF/DOCX)](./paper.pdf)
 
-> **Note:** Replace `YOUR-USERNAME` and `YOUR-REPO-NAME` with your actual GitHub username and repository name once GitHub Pages is enabled.
-
 ---
 
 ## Research Overview
